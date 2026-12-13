@@ -1,0 +1,37 @@
+{
+  "decision_offset_at_stop": 75,
+  "first_offset_after_restart": 75,
+  "forced_pause_seconds": 120.04,
+  "elapsed_seconds": 372.26,
+  "active_seconds": 252.22,
+  "vacancies_per_active_minute": 35.68,
+  "vacancies_per_wall_minute": 24.18,
+  "initial_lag": 150,
+  "maximum_sampled_lag": 150,
+  "decision_lag_at_stop": 75,
+  "final_lag": 0,
+  "answers_messages": 150,
+  "chunked": false,
+  "integrity": {
+    "table": "gold.vacancy_answers_qwen15",
+    "snapshot_id": 4642964689241736749,
+    "expected_rows": 150,
+    "rows": 150,
+    "unique_ids": 150,
+    "duplicates": [],
+    "missing": [],
+    "unexpected": [],
+    "grades": {
+      "senior": 90,
+      "lead": 15,
+      "middle": 27,
+      "junior": 18
+    },
+    "work_formats": {
+      "удалённо": 91,
+      "гибрид": 24,
+      "офис": 31,
+      "не указано": 4
+    }
+  }
+}

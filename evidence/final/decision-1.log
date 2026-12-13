@@ -1,0 +1,152 @@
+2026-12-13T16:56:05Z decision started group=hw7-decision model=qwen2.5:1.5b chunked=False grade_prompt=codes format_prompt=codes
+2026-12-13T16:56:06Z read vacancy_id=107152261 offset=0
+2026-12-13T16:56:08Z committed vacancy_id=107152261 next_offset=1 answer_offset=0
+2026-12-13T16:56:08Z read vacancy_id=107148368 offset=1
+2026-12-13T16:56:09Z committed vacancy_id=107148368 next_offset=2 answer_offset=1
+2026-12-13T16:56:09Z read vacancy_id=107142568 offset=2
+2026-12-13T16:56:10Z committed vacancy_id=107142568 next_offset=3 answer_offset=2
+2026-12-13T16:56:10Z read vacancy_id=107132294 offset=3
+2026-12-13T16:56:12Z committed vacancy_id=107132294 next_offset=4 answer_offset=3
+2026-12-13T16:56:12Z read vacancy_id=107129608 offset=4
+2026-12-13T16:56:14Z committed vacancy_id=107129608 next_offset=5 answer_offset=4
+2026-12-13T16:56:14Z read vacancy_id=107119078 offset=5
+2026-12-13T16:56:16Z committed vacancy_id=107119078 next_offset=6 answer_offset=5
+2026-12-13T16:56:16Z read vacancy_id=107119009 offset=6
+2026-12-13T16:56:18Z committed vacancy_id=107119009 next_offset=7 answer_offset=6
+2026-12-13T16:56:18Z read vacancy_id=107116493 offset=7
+2026-12-13T16:56:19Z committed vacancy_id=107116493 next_offset=8 answer_offset=7
+2026-12-13T16:56:19Z read vacancy_id=107107879 offset=8
+2026-12-13T16:56:20Z committed vacancy_id=107107879 next_offset=9 answer_offset=8
+2026-12-13T16:56:20Z read vacancy_id=106917972 offset=9
+2026-12-13T16:56:22Z committed vacancy_id=106917972 next_offset=10 answer_offset=9
+2026-12-13T16:56:22Z read vacancy_id=106906370 offset=10
+2026-12-13T16:56:23Z committed vacancy_id=106906370 next_offset=11 answer_offset=10
+2026-12-13T16:56:23Z read vacancy_id=106757788 offset=11
+2026-12-13T16:56:24Z committed vacancy_id=106757788 next_offset=12 answer_offset=11
+2026-12-13T16:56:24Z read vacancy_id=106714931 offset=12
+2026-12-13T16:56:26Z committed vacancy_id=106714931 next_offset=13 answer_offset=12
+2026-12-13T16:56:26Z read vacancy_id=106128584 offset=13
+2026-12-13T16:56:26Z committed vacancy_id=106128584 next_offset=14 answer_offset=13
+2026-12-13T16:56:26Z read vacancy_id=107015010 offset=14
+2026-12-13T16:56:28Z committed vacancy_id=107015010 next_offset=15 answer_offset=14
+2026-12-13T16:56:28Z read vacancy_id=106798963 offset=15
+2026-12-13T16:56:29Z committed vacancy_id=106798963 next_offset=16 answer_offset=15
+2026-12-13T16:56:29Z read vacancy_id=106788417 offset=16
+2026-12-13T16:56:31Z committed vacancy_id=106788417 next_offset=17 answer_offset=16
+2026-12-13T16:56:31Z read vacancy_id=107017502 offset=17
+2026-12-13T16:56:33Z committed vacancy_id=107017502 next_offset=18 answer_offset=17
+2026-12-13T16:56:33Z read vacancy_id=107017251 offset=18
+2026-12-13T16:56:35Z committed vacancy_id=107017251 next_offset=19 answer_offset=18
+2026-12-13T16:56:35Z read vacancy_id=107013885 offset=19
+2026-12-13T16:56:37Z committed vacancy_id=107013885 next_offset=20 answer_offset=19
+2026-12-13T16:56:37Z read vacancy_id=107013357 offset=20
+2026-12-13T16:56:38Z committed vacancy_id=107013357 next_offset=21 answer_offset=20
+2026-12-13T16:56:38Z read vacancy_id=107013268 offset=21
+2026-12-13T16:56:40Z committed vacancy_id=107013268 next_offset=22 answer_offset=21
+2026-12-13T16:56:40Z read vacancy_id=107012362 offset=22
+2026-12-13T16:56:41Z committed vacancy_id=107012362 next_offset=23 answer_offset=22
+2026-12-13T16:56:41Z read vacancy_id=107010971 offset=23
+2026-12-13T16:56:42Z committed vacancy_id=107010971 next_offset=24 answer_offset=23
+2026-12-13T16:56:42Z read vacancy_id=107010835 offset=24
+2026-12-13T16:56:43Z committed vacancy_id=107010835 next_offset=25 answer_offset=24
+2026-12-13T16:56:43Z read vacancy_id=107004986 offset=25
+2026-12-13T16:56:45Z committed vacancy_id=107004986 next_offset=26 answer_offset=25
+2026-12-13T16:56:45Z read vacancy_id=107004707 offset=26
+2026-12-13T16:56:46Z committed vacancy_id=107004707 next_offset=27 answer_offset=26
+2026-12-13T16:56:46Z read vacancy_id=107001664 offset=27
+2026-12-13T16:56:48Z committed vacancy_id=107001664 next_offset=28 answer_offset=27
+2026-12-13T16:56:48Z read vacancy_id=107000613 offset=28
+2026-12-13T16:56:48Z committed vacancy_id=107000613 next_offset=29 answer_offset=28
+2026-12-13T16:56:48Z read vacancy_id=106999013 offset=29
+2026-12-13T16:56:50Z committed vacancy_id=106999013 next_offset=30 answer_offset=29
+2026-12-13T16:56:50Z read vacancy_id=106992571 offset=30
+2026-12-13T16:56:52Z committed vacancy_id=106992571 next_offset=31 answer_offset=30
+2026-12-13T16:56:52Z read vacancy_id=106990418 offset=31
+2026-12-13T16:56:53Z committed vacancy_id=106990418 next_offset=32 answer_offset=31
+2026-12-13T16:56:53Z read vacancy_id=106986902 offset=32
+2026-12-13T16:56:55Z committed vacancy_id=106986902 next_offset=33 answer_offset=32
+2026-12-13T16:56:55Z read vacancy_id=106984853 offset=33
+2026-12-13T16:56:57Z committed vacancy_id=106984853 next_offset=34 answer_offset=33
+2026-12-13T16:56:57Z read vacancy_id=106977789 offset=34
+2026-12-13T16:56:59Z committed vacancy_id=106977789 next_offset=35 answer_offset=34
+2026-12-13T16:56:59Z read vacancy_id=106977355 offset=35
+2026-12-13T16:57:01Z committed vacancy_id=106977355 next_offset=36 answer_offset=35
+2026-12-13T16:57:01Z read vacancy_id=106976291 offset=36
+2026-12-13T16:57:02Z committed vacancy_id=106976291 next_offset=37 answer_offset=36
+2026-12-13T16:57:02Z read vacancy_id=106976131 offset=37
+2026-12-13T16:57:04Z committed vacancy_id=106976131 next_offset=38 answer_offset=37
+2026-12-13T16:57:04Z read vacancy_id=106976007 offset=38
+2026-12-13T16:57:06Z committed vacancy_id=106976007 next_offset=39 answer_offset=38
+2026-12-13T16:57:06Z read vacancy_id=106975743 offset=39
+2026-12-13T16:57:07Z committed vacancy_id=106975743 next_offset=40 answer_offset=39
+2026-12-13T16:57:07Z read vacancy_id=106975469 offset=40
+2026-12-13T16:57:09Z committed vacancy_id=106975469 next_offset=41 answer_offset=40
+2026-12-13T16:57:09Z read vacancy_id=106974147 offset=41
+2026-12-13T16:57:10Z committed vacancy_id=106974147 next_offset=42 answer_offset=41
+2026-12-13T16:57:10Z read vacancy_id=106970820 offset=42
+2026-12-13T16:57:12Z committed vacancy_id=106970820 next_offset=43 answer_offset=42
+2026-12-13T16:57:12Z read vacancy_id=106969392 offset=43
+2026-12-13T16:57:13Z committed vacancy_id=106969392 next_offset=44 answer_offset=43
+2026-12-13T16:57:13Z read vacancy_id=106969350 offset=44
+2026-12-13T16:57:15Z committed vacancy_id=106969350 next_offset=45 answer_offset=44
+2026-12-13T16:57:15Z read vacancy_id=106968276 offset=45
+2026-12-13T16:57:17Z committed vacancy_id=106968276 next_offset=46 answer_offset=45
+2026-12-13T16:57:17Z read vacancy_id=106967838 offset=46
+2026-12-13T16:57:19Z committed vacancy_id=106967838 next_offset=47 answer_offset=46
+2026-12-13T16:57:19Z read vacancy_id=106967266 offset=47
+2026-12-13T16:57:21Z committed vacancy_id=106967266 next_offset=48 answer_offset=47
+2026-12-13T16:57:21Z read vacancy_id=106947742 offset=48
+2026-12-13T16:57:24Z committed vacancy_id=106947742 next_offset=49 answer_offset=48
+2026-12-13T16:57:24Z read vacancy_id=106548408 offset=49
+2026-12-13T16:57:25Z committed vacancy_id=106548408 next_offset=50 answer_offset=49
+2026-12-13T16:57:25Z read vacancy_id=106779910 offset=50
+2026-12-13T16:57:27Z committed vacancy_id=106779910 next_offset=51 answer_offset=50
+2026-12-13T16:57:27Z read vacancy_id=106487594 offset=51
+2026-12-13T16:57:29Z committed vacancy_id=106487594 next_offset=52 answer_offset=51
+2026-12-13T16:57:29Z read vacancy_id=106920305 offset=52
+2026-12-13T16:57:31Z committed vacancy_id=106920305 next_offset=53 answer_offset=52
+2026-12-13T16:57:31Z read vacancy_id=106918667 offset=53
+2026-12-13T16:57:32Z committed vacancy_id=106918667 next_offset=54 answer_offset=53
+2026-12-13T16:57:32Z read vacancy_id=106913244 offset=54
+2026-12-13T16:57:33Z committed vacancy_id=106913244 next_offset=55 answer_offset=54
+2026-12-13T16:57:33Z read vacancy_id=106913167 offset=55
+2026-12-13T16:57:35Z committed vacancy_id=106913167 next_offset=56 answer_offset=55
+2026-12-13T16:57:35Z read vacancy_id=106911025 offset=56
+2026-12-13T16:57:36Z committed vacancy_id=106911025 next_offset=57 answer_offset=56
+2026-12-13T16:57:36Z read vacancy_id=106907442 offset=57
+2026-12-13T16:57:38Z committed vacancy_id=106907442 next_offset=58 answer_offset=57
+2026-12-13T16:57:38Z read vacancy_id=106906920 offset=58
+2026-12-13T16:57:40Z committed vacancy_id=106906920 next_offset=59 answer_offset=58
+2026-12-13T16:57:40Z read vacancy_id=106906398 offset=59
+2026-12-13T16:57:41Z committed vacancy_id=106906398 next_offset=60 answer_offset=59
+2026-12-13T16:57:41Z read vacancy_id=106906359 offset=60
+2026-12-13T16:57:44Z committed vacancy_id=106906359 next_offset=61 answer_offset=60
+2026-12-13T16:57:44Z read vacancy_id=106906013 offset=61
+2026-12-13T16:57:45Z committed vacancy_id=106906013 next_offset=62 answer_offset=61
+2026-12-13T16:57:45Z read vacancy_id=106904962 offset=62
+2026-12-13T16:57:47Z committed vacancy_id=106904962 next_offset=63 answer_offset=62
+2026-12-13T16:57:47Z read vacancy_id=106904350 offset=63
+2026-12-13T16:57:49Z committed vacancy_id=106904350 next_offset=64 answer_offset=63
+2026-12-13T16:57:49Z read vacancy_id=106901448 offset=64
+2026-12-13T16:57:50Z committed vacancy_id=106901448 next_offset=65 answer_offset=64
+2026-12-13T16:57:50Z read vacancy_id=106901311 offset=65
+2026-12-13T16:57:52Z committed vacancy_id=106901311 next_offset=66 answer_offset=65
+2026-12-13T16:57:52Z read vacancy_id=106899196 offset=66
+2026-12-13T16:57:54Z committed vacancy_id=106899196 next_offset=67 answer_offset=66
+2026-12-13T16:57:54Z read vacancy_id=106898459 offset=67
+2026-12-13T16:57:55Z committed vacancy_id=106898459 next_offset=68 answer_offset=67
+2026-12-13T16:57:55Z read vacancy_id=106897605 offset=68
+2026-12-13T16:57:57Z committed vacancy_id=106897605 next_offset=69 answer_offset=68
+2026-12-13T16:57:57Z read vacancy_id=106894247 offset=69
+2026-12-13T16:57:59Z committed vacancy_id=106894247 next_offset=70 answer_offset=69
+2026-12-13T16:57:59Z read vacancy_id=106892524 offset=70
+2026-12-13T16:58:00Z committed vacancy_id=106892524 next_offset=71 answer_offset=70
+2026-12-13T16:58:00Z read vacancy_id=106891537 offset=71
+2026-12-13T16:58:02Z committed vacancy_id=106891537 next_offset=72 answer_offset=71
+2026-12-13T16:58:02Z read vacancy_id=106891509 offset=72
+2026-12-13T16:58:03Z committed vacancy_id=106891509 next_offset=73 answer_offset=72
+2026-12-13T16:58:03Z read vacancy_id=106891487 offset=73
+2026-12-13T16:58:05Z committed vacancy_id=106891487 next_offset=74 answer_offset=73
+2026-12-13T16:58:05Z read vacancy_id=106890638 offset=74
+2026-12-13T16:58:07Z committed vacancy_id=106890638 next_offset=75 answer_offset=74
+2026-12-13T16:58:07Z read vacancy_id=106890372 offset=75

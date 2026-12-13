@@ -1,0 +1,20 @@
+
+2026-12-13T16:58:07.665+00:00 after SIGKILL hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-da444c55-dc69-48e8-8afa-2e2867009236 /172.26.0.1     rdkafka
+
+2026-12-13T16:58:09.455+00:00 after SIGKILL hw7-iceberg
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-iceberg     answers         0          75              75              0               rdkafka-81ebdb09-91dc-496d-b57c-317daf5134d5 /172.26.0.1     rdkafka
+
+2026-12-13T17:02:17.778+00:00 finished hw7-decision
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-3aa229ee-2451-4786-9941-1c435714235d /172.26.0.1     rdkafka
+
+2026-12-13T17:02:20.727+00:00 finished hw7-iceberg
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-iceberg     answers         0          150             150             0               rdkafka-81ebdb09-91dc-496d-b57c-317daf5134d5 /172.26.0.1     rdkafka
