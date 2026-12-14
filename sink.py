@@ -26,8 +26,6 @@ ICEBERG_SCHEMA = Schema(
 
 
 def persist(table, answer):
-    # The single answers partition has one active consumer. A replay of an
-    # already committed Iceberg append keeps the first result for the vacancy.
     vacancy_id = answer["vacancy_id"]
     table.refresh()
     if table.scan(row_filter=EqualTo("vacancy_id", vacancy_id), limit=1).to_arrow().num_rows:

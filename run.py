@@ -1,5 +1,3 @@
-"""Run an empty Kafka/Iceberg pipeline and record a mid-stream SIGKILL test."""
-
 import argparse
 import csv
 import json
@@ -51,7 +49,7 @@ def stop(process):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Run the pipeline and record a mid-stream SIGKILL test.")
     parser.add_argument("--lake", type=Path, required=True)
     parser.add_argument("--table", default=TABLE)
     parser.add_argument("--input", type=Path, default=Path("data/vacancies.jsonl"))

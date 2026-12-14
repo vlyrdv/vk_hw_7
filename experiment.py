@@ -1,5 +1,3 @@
-"""Compare format predictions on the 20 longest selected vacancies."""
-
 import argparse
 import csv
 import json
@@ -8,11 +6,11 @@ from statistics import mean
 from time import perf_counter
 
 from common import read_jsonl
-from model import FORMAT_PROMPT, MODEL, ask, chunked_format, clean_text
+from model import MODEL, ask, chunked_format, clean_text
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Compare full and split descriptions on the 20 longest vacancies.")
     parser.add_argument("--input", type=Path, default=Path("data/vacancies.jsonl"))
     parser.add_argument("--output", type=Path, default=Path("evidence/experiment.csv"))
     args = parser.parse_args()
@@ -21,8 +19,7 @@ def main():
     if len(sample) != 20:
         raise ValueError("The experiment needs 20 vacancies")
 
-    # Exclude model startup from both measurements.
-    ask("Аналитик", "Работа в офисе.", ["work_format"])
+    ask("Аналитик", "Работа в офисе.", "work_format")
     results = []
     for index, row in enumerate(sample):
         text = clean_text(row["description"])
@@ -32,7 +29,7 @@ def main():
         for variant in order:
             start = perf_counter()
             if variant == "full":
-                full = ask(name, text, ["work_format"])["work_format"]
+                full = ask(name, text, "work_format")
             else:
                 chunked, parts = chunked_format(name, text)
             timings[variant] = perf_counter() - start
@@ -59,7 +56,6 @@ def main():
     chunk_mean = mean(r["chunked_seconds"] for r in results)
     summary = {
         "model": MODEL,
-        "format_prompt": FORMAT_PROMPT,
         "sample_size": len(results),
         "changed": sum(r["full"] != r["chunked"] for r in results),
         "full_mean_seconds": full_mean,

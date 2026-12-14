@@ -1,8 +1,0 @@
-{
-  "model": "qwen2.5:0.5b",
-  "sample_size": 20,
-  "changed": 2,
-  "full_mean_seconds": 0.489455,
-  "chunked_mean_seconds": 0.44766,
-  "time_ratio": 0.9146091060465212
-}

@@ -1,5 +1,3 @@
-"""Verify Iceberg against the selected batch and export the persisted answers."""
-
 import argparse
 import csv
 import json
@@ -46,7 +44,7 @@ def verify(lake, identifier, input_path, output_path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Verify the Iceberg table and export its answers.")
     parser.add_argument("--lake", type=Path, required=True)
     parser.add_argument("--table", default=TABLE)
     parser.add_argument("--input", type=Path, default=Path("data/vacancies.jsonl"))

@@ -1,5 +1,3 @@
-"""Select vacancies from HW6 Silver and recover omitted text from the original HH archive."""
-
 import argparse
 import json
 from datetime import datetime, timezone
@@ -56,7 +54,6 @@ def select_batch(silver, hh_archive, limit):
         full_time = publication_time(item["published_at"])
         eligible.append((published_date, full_time, vacancy_id, name, description))
 
-    # Use the publication date from Silver, with vacancy_id as the tie-breaker.
     eligible.sort(key=lambda row: (row[0], row[2]), reverse=True)
     seen_descriptions = set()
     prepared = []
@@ -88,7 +85,7 @@ def select_batch(silver, hh_archive, limit):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Select the streaming batch from HW6 Silver.")
     parser.add_argument("--lake", type=Path, required=True)
     parser.add_argument("--hh", type=Path, required=True)
     parser.add_argument("--silver", default="silver.analyst")

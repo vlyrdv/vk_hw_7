@@ -4,7 +4,7 @@ import logging
 
 from common import (DECISION_GROUP, commit, configure_logging, make_consumer,
                     make_producer, poll, send, utc_now, validator)
-from model import FORMAT_PROMPT, GRADE_PROMPT, MODEL, classify
+from model import MODEL, classify
 
 
 def main():
@@ -17,8 +17,8 @@ def main():
     producer = make_producer()
     consumer = make_consumer("vacancies", DECISION_GROUP)
     logging.info(
-        "decision started group=%s model=%s chunked=%s grade_prompt=%s format_prompt=%s",
-        DECISION_GROUP, MODEL, args.chunked, GRADE_PROMPT, FORMAT_PROMPT,
+        "decision started group=%s model=%s chunked=%s",
+        DECISION_GROUP, MODEL, args.chunked,
     )
     try:
         while True:

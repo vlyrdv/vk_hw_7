@@ -6,7 +6,6 @@ from pyiceberg.io.pyarrow import PyArrowFileIO
 
 
 class ArchiveFileIO(PyArrowFileIO):
-    """Read old absolute paths from an extracted HW6 archive."""
 
     def new_input(self, location):
         uri = urlsplit(location)
